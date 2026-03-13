@@ -1,0 +1,13 @@
+streamlit 
+langchain-openai 
+langchain-groq 
+langchain-google-genai 
+langchain-core 
+langchain 
+sentence-transformers 
+faiss-cpu 
+numpy 
+duckduckgo-search  
+python-dotenv 
+langchain-community
+huggingface_hub

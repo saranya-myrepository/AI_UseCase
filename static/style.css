@@ -1,0 +1,87 @@
+html, body, [class*="css"] {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #062c5c 0%, #0a3f7a 60%, #062c5c 100%);
+    border-right: 1px solid #0f5cbf;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #e6f0ff !important;
+}
+
+
+.sidebar-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff !important;
+}
+
+.sidebar-subtitle {
+    font-size: 12px;
+    color: #b9d6ff !important;
+}
+
+
+section[data-testid="stSidebar"] button {
+    background: #0f5cbf !important;
+    border: none !important;
+    color: white !important;
+    border-radius: 8px !important;
+}
+
+section[data-testid="stSidebar"] button:hover {
+    background: #1d75e5 !important;
+}
+
+
+
+.main-header {
+    background: linear-gradient(135deg,#0a3f7a,#1d75e5);
+    border-radius: 14px;
+    padding: 26px;
+    margin-bottom: 20px;
+}
+
+.main-header h1 {
+    color: white;
+    font-size: 28px;
+}
+
+.main-header p {
+    color: #d9e8ff;
+}
+
+
+
+div[data-testid="stMetric"] {
+    background: #f3f8ff;
+    border: 1px solid #d0e3ff;
+    border-radius: 10px;
+}
+
+
+
+div[data-testid="stChatMessage"] {
+    border-radius: 12px;
+    background: #f9fbff;
+}
+
+
+
+div[data-testid="stChatInput"] textarea {
+    background: #ffffff !important;
+    border: 1px solid #c7ddff !important;
+}
+
+
+
+.source-tag {
+    background: #e8f2ff;
+    border: 1px solid #b9d6ff;
+    border-radius: 20px;
+    padding: 3px 12px;
+    font-size: 11px;
+}

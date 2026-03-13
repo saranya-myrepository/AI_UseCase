@@ -1,0 +1,36 @@
+RBI MASTER CIRCULAR - HOME LOANS AND HOUSING FINANCE
+
+LOAN TO VALUE (LTV) RATIO GUIDELINES:
+The Reserve Bank of India has mandated the following LTV limits for individual housing loans extended by all Scheduled Commercial Banks:
+- Home loans up to Rs. 30 lakhs: Maximum LTV ratio of 90 percent
+- Home loans above Rs. 30 lakhs and up to Rs. 75 lakhs: Maximum LTV ratio of 80 percent
+- Home loans above Rs. 75 lakhs: Maximum LTV ratio of 75 percent
+
+RISK WEIGHTS:
+- LTV ratio up to 80 percent: Risk weight of 35 percent
+- LTV ratio between 80 and 90 percent: Risk weight of 50 percent
+
+INTEREST RATE GUIDELINES:
+All floating rate home loans must be linked to an External Benchmark Lending Rate (EBLR). Banks are not permitted to charge foreclosure penalties or prepayment charges on floating rate home loans sanctioned to individual borrowers.
+
+REPAYMENT:
+- Maximum repayment tenure is generally 30 years
+- EMI to Net Monthly Income ratio should not exceed 50 to 60 percent
+- No prepayment penalty on floating rate loans for individual borrowers
+
+DOCUMENTS REQUIRED FOR HOME LOAN APPLICATION:
+Identity Proof: Aadhaar card, PAN card, Passport, Voter ID
+Address Proof: Aadhaar card, utility bills, rental agreement
+Income Proof for Salaried: Last 3 months salary slips, Form 16, ITR for last 2 years, bank statements for 6 months
+Income Proof for Self-employed: ITR for last 3 years, business continuity proof, CA-certified balance sheet
+Property Documents: Sale agreement, title deed, approved building plan, encumbrance certificate
+Other: Passport size photographs, employment certificate or offer letter
+
+PROCESSING FEES:
+Banks typically charge 0.25 percent to 1 percent of the loan amount as processing fee. Many banks waive processing fees during festive seasons.
+
+NPA CLASSIFICATION:
+A home loan is classified as Non-Performing Asset (NPA) if the borrower fails to pay EMI for more than 90 days consecutively.
+
+PRIORITY SECTOR LENDING:
+Home loans up to Rs. 35 lakhs in metropolitan cities qualify as Priority Sector Lending provided property cost does not exceed Rs. 45 lakhs. In non-metropolitan areas, loans up to Rs. 25 lakhs qualify where property cost does not exceed Rs. 30 lakhs.

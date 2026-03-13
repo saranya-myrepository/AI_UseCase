@@ -1,0 +1,224 @@
+RBI MASTER CIRCULAR - HOME LOANS AND HOUSING FINANCE
+=====================================================
+
+OVERVIEW:
+The Reserve Bank of India (RBI) regulates housing loans extended by Scheduled Commercial Banks in India. These guidelines ensure responsible lending, borrower protection, and financial system stability.
+
+=====================================================
+SECTION 1: LOAN TO VALUE (LTV) RATIO GUIDELINES
+=====================================================
+
+The LTV ratio is the percentage of the property value that the bank can lend as a home loan. RBI has mandated the following LTV limits:
+
+For loans up to Rs. 30 lakhs:
+- Maximum LTV ratio: 90 percent
+- Meaning: Bank can lend up to 90 percent of property value
+- Borrower must pay minimum 10 percent as down payment
+
+For loans above Rs. 30 lakhs and up to Rs. 75 lakhs:
+- Maximum LTV ratio: 80 percent
+- Meaning: Bank can lend up to 80 percent of property value
+- Borrower must pay minimum 20 percent as down payment
+
+For loans above Rs. 75 lakhs:
+- Maximum LTV ratio: 75 percent
+- Meaning: Bank can lend up to 75 percent of property value
+- Borrower must pay minimum 25 percent as down payment
+
+Example:
+If property value is Rs. 1 crore and loan amount is above Rs. 75 lakhs, the bank can finance maximum Rs. 75 lakhs. The borrower must arrange Rs. 25 lakhs from own funds.
+
+=====================================================
+SECTION 2: RISK WEIGHTS
+=====================================================
+
+Risk weights determine how much capital banks must set aside against home loans:
+
+- LTV ratio up to 80 percent: Risk weight of 35 percent
+- LTV ratio between 80 and 90 percent: Risk weight of 50 percent
+
+Lower risk weight means banks need less capital, which helps keep interest rates lower for borrowers.
+
+=====================================================
+SECTION 3: INTEREST RATE GUIDELINES
+=====================================================
+
+External Benchmark Lending Rate (EBLR):
+- All floating rate home loans must be linked to an external benchmark
+- Most banks use RBI Repo Rate as their external benchmark
+- Banks add a spread over the benchmark rate
+- Example: If Repo Rate is 6.5 percent and bank spread is 2.5 percent, effective rate is 9 percent
+
+Fixed vs Floating Rate:
+- Floating rate loans change when RBI changes repo rate
+- Fixed rate loans remain constant throughout tenure
+- Most home loans in India are floating rate
+
+Foreclosure and Prepayment:
+- Banks cannot charge foreclosure penalty on floating rate home loans for individual borrowers
+- No prepayment charges on floating rate loans
+- This is mandated by RBI to protect borrowers
+
+=====================================================
+SECTION 4: REPAYMENT GUIDELINES
+=====================================================
+
+Loan Tenure:
+- Maximum repayment tenure: 30 years
+- Longer tenure means lower EMI but higher total interest paid
+- Recommended tenure: Up to retirement age
+
+EMI to Income Ratio:
+- EMI should not exceed 50 to 60 percent of net monthly income
+- Banks assess Fixed Obligation to Income Ratio (FOIR) before approval
+- Example: If net monthly income is Rs. 50,000, maximum EMI should be Rs. 25,000 to Rs. 30,000
+
+EMI Calculation Formula:
+EMI = P x R x (1+R)^N / ((1+R)^N - 1)
+Where:
+P = Principal loan amount
+R = Monthly interest rate (Annual rate divided by 12)
+N = Number of monthly instalments
+
+Example:
+Loan amount: Rs. 50 lakhs
+Interest rate: 9 percent per annum
+Tenure: 20 years (240 months)
+Monthly rate: 9/12/100 = 0.0075
+EMI = approximately Rs. 44,986 per month
+
+=====================================================
+SECTION 5: DOCUMENTS REQUIRED FOR HOME LOAN
+=====================================================
+
+Identity Proof (any one):
+- Aadhaar card
+- PAN card
+- Passport
+- Voter ID card
+- Driving licence
+
+Address Proof (any one):
+- Aadhaar card
+- Utility bills (electricity, water, gas)
+- Rental agreement
+- Passport
+
+Income Proof for Salaried Employees:
+- Last 3 months salary slips
+- Form 16 for last 2 years
+- Income Tax Returns (ITR) for last 2 years
+- Bank statements for last 6 months
+- Employment certificate or offer letter
+
+Income Proof for Self-Employed:
+- Income Tax Returns for last 3 years
+- Certified Profit and Loss statement
+- Business continuity proof
+- CA certified balance sheet
+- Bank statements for last 12 months
+- Business registration certificate
+
+Property Documents:
+- Sale agreement or sale deed
+- Title deed showing ownership chain
+- Approved building plan from municipality
+- Encumbrance certificate
+- Property tax receipts
+- NOC from housing society if applicable
+- Occupancy certificate for ready properties
+
+Other Documents:
+- Passport size photographs (2 to 4)
+- Duly filled loan application form
+- Processing fee cheque
+
+=====================================================
+SECTION 6: HOME LOAN PROCESSING AND APPROVAL
+=====================================================
+
+Steps in Home Loan Processing:
+1. Application submission with all documents
+2. Document verification by bank officials
+3. Credit score check (CIBIL score verification)
+4. Field investigation and personal discussion
+5. Technical verification of property by bank-appointed engineer
+6. Legal verification of property documents by bank lawyer
+7. Property valuation by approved valuer
+8. Credit approval by sanctioning authority
+9. Loan sanction letter issued to borrower
+10. Execution of loan agreement
+11. Registration of mortgage with registrar
+12. Disbursement of loan amount
+
+Processing Time:
+- Document verification: 3 to 5 working days
+- Technical and legal: 5 to 7 working days
+- Total approval: 7 to 15 working days typically
+
+=====================================================
+SECTION 7: PRIORITY SECTOR LENDING
+=====================================================
+
+Home loans qualify as Priority Sector Lending (PSL) under these conditions:
+
+Metropolitan cities (population above 10 lakhs):
+- Loan amount up to Rs. 35 lakhs
+- Property cost must not exceed Rs. 45 lakhs
+
+Non-metropolitan cities:
+- Loan amount up to Rs. 25 lakhs
+- Property cost must not exceed Rs. 30 lakhs
+
+Importance of PSL classification:
+- Banks must maintain 40 percent of loans in priority sector
+- PSL loans often have slightly better terms
+- Helps banks meet regulatory requirements
+
+=====================================================
+SECTION 8: NPA CLASSIFICATION
+=====================================================
+
+Non-Performing Asset (NPA) definition for home loans:
+- A home loan becomes NPA if EMI is overdue for more than 90 days
+- Banks must classify such accounts and make provisions
+
+NPA Categories:
+- Sub-standard: NPA for less than 12 months
+- Doubtful: NPA for more than 12 months
+- Loss: Where recovery is not possible
+
+Impact on Borrower:
+- NPA classification damages CIBIL credit score severely
+- Makes future loan applications very difficult
+- Bank can initiate recovery proceedings under SARFAESI Act
+
+=====================================================
+SECTION 9: PROCESSING FEES AND CHARGES
+=====================================================
+
+Processing Fee:
+- Typically 0.25 percent to 1 percent of loan amount
+- Example: On Rs. 50 lakh loan, processing fee can be Rs. 12,500 to Rs. 50,000
+- Many banks waive processing fees during festive seasons (Diwali, New Year)
+
+Other Charges:
+- Legal and technical verification charges: Rs. 5,000 to Rs. 15,000
+- CERSAI registration fee: Rs. 50 to Rs. 100
+- Stamp duty on loan agreement: As per state government rates
+- Insurance premium if loan-linked insurance is taken
+
+=====================================================
+SECTION 10: BALANCE TRANSFER
+=====================================================
+
+Home loan balance transfer allows borrower to shift loan from one bank to another:
+- Useful when another bank offers lower interest rate
+- No prepayment penalty on floating rate loans (RBI mandate)
+- New bank pays off old bank and borrower gets new loan at lower rate
+- Processing fee charged by new bank
+
+When to consider balance transfer:
+- If difference in interest rate is more than 0.5 percent
+- If significant loan tenure remains
+- Helps save substantial interest over remaining tenure

@@ -1,0 +1,57 @@
+```
+PRADHAN MANTRI AWAS YOJANA (PMAY) - HOUSING FOR ALL SCHEME
+
+OVERVIEW:
+Pradhan Mantri Awas Yojana is a flagship affordable housing scheme launched by the Government of India in June 2015. The mission aims to provide housing for all urban and rural poor by ensuring every family has a pucca house with basic amenities.
+
+PMAY BENEFICIARY CATEGORIES AND INTEREST SUBSIDY:
+
+1. ECONOMICALLY WEAKER SECTION (EWS):
+Annual household income: Up to Rs. 3 lakhs
+Maximum loan amount eligible for subsidy: Rs. 6 lakhs
+Interest subsidy rate: 6.5 percent per annum
+Maximum subsidy amount: Rs. 2.67 lakhs
+Maximum carpet area allowed: 30 square meters
+
+2. LOWER INCOME GROUP (LIG):
+Annual household income: Rs. 3 lakhs to Rs. 6 lakhs
+Maximum loan amount eligible for subsidy: Rs. 6 lakhs
+Interest subsidy rate: 6.5 percent per annum
+Maximum subsidy amount: Rs. 2.67 lakhs
+Maximum carpet area allowed: 60 square meters
+
+3. MIDDLE INCOME GROUP I (MIG-I):
+Annual household income: Rs. 6 lakhs to Rs. 12 lakhs
+Maximum loan amount eligible for subsidy: Rs. 9 lakhs
+Interest subsidy rate: 4 percent per annum
+Maximum subsidy amount: Rs. 2.35 lakhs
+Maximum carpet area allowed: 160 square meters
+
+4. MIDDLE INCOME GROUP II (MIG-II):
+Annual household income: Rs. 12 lakhs to Rs. 18 lakhs
+Maximum loan amount eligible for subsidy: Rs. 12 lakhs
+Interest subsidy rate: 3 percent per annum
+Maximum subsidy amount: Rs. 2.30 lakhs
+Maximum carpet area allowed: 200 square meters
+
+ELIGIBILITY CONDITIONS FOR PMAY:
+- Beneficiary family must not own a pucca house anywhere in India
+- Beneficiary or any family member should not have availed central assistance under any housing scheme previously
+- For EWS and LIG categories, the female member of the household must be co-owner or sole owner of the house
+- Aadhaar card is mandatory for all beneficiaries
+- The house must be in the name of female head of household or jointly with male head
+
+HOW THE INTEREST SUBSIDY WORKS:
+The interest subsidy under PMAY is credited upfront as a lump sum directly to the loan account of the beneficiary through the Primary Lending Institution (PLI). This reduces the outstanding principal and consequently lowers the monthly EMI amount.
+
+DOCUMENTS REQUIRED FOR PMAY APPLICATION:
+- Aadhaar card (mandatory for all family members)
+- Income certificate issued by competent authority
+- Caste certificate if applicable for SC, ST, OBC categories
+- Bank account details linked to Aadhaar
+- Property documents and land ownership proof
+- Self-declaration confirming non-ownership of pucca house
+- Photograph of applicant
+
+IMPLEMENTING AGENCIES:
+Primary Lending Institutions including Scheduled Commercial Banks, Housing Finance Companies, Regional Rural Banks, State Cooperative Banks, and Urban Cooperative Banks are authorized to implement PMAY.
